@@ -1,0 +1,76 @@
+body {
+    margin: auto;
+}
+
+.topo {
+    display: flex;
+    height: 100vh;
+}
+.esquerda {
+    width: 50%;
+    padding: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.logo {
+    width: 50%;
+    object-fit: contain;
+    margin: auto;
+}
+
+.input {
+    border: none;
+    outline: none;
+    width: 70%;
+}
+
+hr {
+    width: 70%;
+}
+
+.senha {
+    margin-left: 20px;
+    color: gray;
+}
+.acoes {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 30px;
+}
+
+.icones i {
+    font-size: 25px;
+    margin: 10px;
+    padding: 12px;
+    border-radius: 50%;
+    color: white;
+}
+
+.F { background-color: var(--bs-primary); }
+.G { background-color: var(--bs-danger); }
+.T { background-color: var(--bs-info); }
+.in { background-color: var(--bs-primary); }
+
+@media (max-width: 768px) {
+    .topo {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .esquerda {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .input {
+        width: 100%;
+    }
+
+    .senha {
+        display: block;
+        margin: 10px 0;
+    }
+}
